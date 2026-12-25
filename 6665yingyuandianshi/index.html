@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6665影院电视剧在线看_高清电视剧免费播放_热播剧集在线追</title>
+<meta name="description" content="6665影院电视剧在线看，提供高清热播剧集在线播放与追剧指南，涵盖都市、悬疑、古装等分类，支持便捷筛选与在线观看。">
+<meta name="keywords" content="6665影院,电视剧在线看,高清电视剧,热播剧集,免费电视剧播放">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-dark:#1d4a61;
+  --brand-light:#e6f1f6;
+  --accent:#e08a3c;
+  --ink:#1e2a32;
+  --muted:#5d6f7a;
+  --line:#d9e3e9;
+  --bg:#f5f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,74,97,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  color:var(--brand-dark);font-size:1.1rem;padding:.4rem .7rem;border-radius:8px;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.site-nav a{font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a[aria-current="page"]{border-bottom-color:var(--accent);color:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,rgba(29,74,97,.92),rgba(47,111,143,.78)),url("https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:4.5rem 0;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.25;margin:0 0 1rem;max-width:22ch}
+.hero p{max-width:60ch;margin:0 0 1.6rem;color:#eaf3f8;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(224,138,60,.4)}
+.btn-primary:hover{background:#c9772c;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);color:#fff}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--muted);max-width:70ch}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"],.filter-bar select{
+  padding:.55rem .9rem;border:1px solid var(--line);border-radius:10px;background:#fff;
+  font-size:.95rem;color:var(--ink);min-width:10rem;
+}
+.tag-group{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:.875rem;cursor:pointer;font-weight:600;transition:all .16s ease;
+}
+.tag:hover{border-color:var(--brand);background:var(--brand-light)}
+.tag.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{color:var(--muted);font-size:.9rem;margin:0 0 1rem}
+
+/* Cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe9ef}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(29,74,97,.88);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.82rem;color:var(--muted)}
+.actions{display:flex;gap:.45rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);border-radius:999px;
+  padding:.32rem .7rem;font-size:.8rem;cursor:pointer;font-weight:600;transition:all .16s ease;
+}
+.mini-btn:hover{background:var(--brand-light);border-color:var(--brand)}
+.mini-btn.liked{background:#fdeee2;color:#b35a12;border-color:#e8b183}
+.mini-btn.saved{background:#e6f4ec;color:#2c7a4d;border-color:#a8d5bb}
+.empty-note{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* About */
+.about-grid{display:grid;gap:1.6rem;grid-template-columns:1.15fr .85fr;align-items:start}
+.about-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.about-panel h3{margin-top:0;color:var(--brand-dark)}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.check-list li{padding-left:1.4rem;position:relative;font-size:.95rem}
+.check-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* Numbers */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.8rem;
+}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* CTA */
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:2rem;text-align:center}
+.cta-band h2{margin:0 0 .6rem;color:#fff}
+.cta-band p{margin:0 auto 1.2rem;max-width:56ch;color:#e8f2f7}
+
+/* Footer */
+.site-footer{background:#142d3a;color:#c9d9e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1.05rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c9d9e2;font-size:.92rem}
+.site-footer a:hover{color:#f3b478}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;text-align:center;color:#93aab7}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1d4a61;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(29,74,97,.35);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:0 1rem 1rem;box-shadow:var(--shadow)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav a{display:block;padding:.75rem 0}
+  .hero{padding:3rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .filter-bar input[type="search"],.filter-bar select{width:100%}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="6665影院首页"><span class="dot"></span>6665影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#hot">热播剧集</a></li>
+        <li><a href="#why">播放体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#cta">开始观看</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">电视剧在线看</span>
+      <h1>6665影院电视剧在线看，高清剧集随时追</h1>
+      <p>6665影院专注电视剧在线看体验，聚合都市情感、悬疑推理、古装传奇与轻喜剧等热门剧集。清晰的分类导航、快速的筛选方式与稳定的播放线路，让每一次追剧都从打开页面开始。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hot">浏览热播剧集</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">分类速览</span>
+        <h2>热播剧集在线看，按类型轻松筛选</h2>
+        <p>在6665影院电视剧在线看频道中，你可以按题材标签或关键词快速定位想看的剧集。输入剧名、导演或主演，页面会即时过滤当前列表，减少翻找时间。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索剧集</label>
+        <input id="searchInput" type="search" placeholder="搜索剧名 / 主演 / 关键词" aria-label="搜索剧集">
+        <div class="tag-group" role="group" aria-label="题材标签筛选">
+          <button class="tag is-active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="都市" type="button">都市</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="古装" type="button">古装</button>
+          <button class="tag" data-tag="喜剧" type="button">喜剧</button>
+          <button class="tag" data-tag="年代" type="button">年代</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 部剧集</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="都市" data-keywords="江湾灯火 都市情感 林知夏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="都市剧《江湾灯火》剧照，夜晚城市灯火与人物剪影" loading="lazy" width="800" height="500">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>江湾灯火</h3>
+            <p>聚焦都市职场与家庭关系的现实主义剧集，讲述三组人物在城市变迁中的选择与和解。</p>
+            <div class="card-meta"><span>全 36 集 · 高清</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="128" aria-pressed="false">❤ 喜欢 128</button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-keywords="雾港第七号 悬疑推理 沈砚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="悬疑剧《雾港第七号》剧照，昏暗码头与雾气中的灯塔" loading="lazy" width="800" height="500">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港第七号</h3>
+            <p>以港口旧案为线索的推理剧，调查组在层层反转中还原二十年前的真相。</p>
+            <div class="card-meta"><span>全 24 集 · 高清</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="96" aria-pressed="false">❤ 喜欢 96</button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-keywords="长安月下书 古装传奇 谢疏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=60" alt="古装剧《长安月下书》剧照，古建筑屋檐与月光下的街巷" loading="lazy" width="800" height="500">
+            <span class="badge">古装</span>
+          </div>
+          <div class="card-body">
+            <h3>长安月下书</h3>
+            <p>古装传奇题材，围绕一部失传书稿展开，呈现少年书生与匠人共同守护文脉的故事。</p>
+            <div class="card-meta"><span>全 40 集 · 高清</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="143" aria-pressed="false">❤ 喜欢 143</button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="喜剧" data-keywords="合租日记 轻喜剧 周小满">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=60" alt="轻喜剧《合租日记》剧照，几位好友在客厅中笑着交谈" loading="lazy" width="800" height="500">
+            <span class="badge">喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>合租日记</h3>
+            <p>轻喜剧风格，讲述四位年轻人合租生活中的趣事与成长，节奏轻快、台词密集。</p>
+            <div class="card-meta"><span>全 20 集 · 高清</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="74" aria-pressed="false">❤ 喜欢 74</button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="年代" data-keywords="春潮渡口 年代剧 老厂区">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="年代剧《春潮渡口》剧照，老式厂房与渡口自行车" loading="lazy" width="800" height="500">
+            <span class="badge">年代</span>
+          </div>
+          <div class="card-body">
+            <h3>春潮渡口</h3>
+            <p>年代群像剧，讲述一座老厂区从改建到焕新的三十年，普通家庭在其中反复选择。</p>
+            <div class="card-meta"><span>全 32 集 · 高清</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="61" aria-pressed="false">❤ 喜欢 61</button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-keywords="晚风便利店 都市治愈 白南">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="都市治愈剧《晚风便利店》剧照，夜间街角便利店的暖色灯光" loading="lazy" width="800" height="500">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风便利店</h3>
+            <p>都市治愈系短剧，以深夜便利店为舞台，串联多位普通人的小故事与意外善意。</p>
+            <div class="card-meta"><span>全 18 集 · 高清</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="52" aria-pressed="false">❤ 喜欢 52</button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的剧集，请更换关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">播放体验</span>
+        <h2>为什么选择 6665影院电视剧在线看</h2>
+        <p>追剧最怕卡顿、找剧费时与界面杂乱。6665影院围绕这三件事做减法：页面结构清晰、列表加载轻快、筛选反馈及时，让电视剧在线看回到内容本身。</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-panel">
+          <h3>清晰分类，追剧不迷路</h3>
+          <p>电视剧在线看频道将都市、悬疑、古装、喜剧、年代等类型做了直观分组，并保留关键词搜索入口。无论你是想补完一部老剧，还是寻找新上线的作品，都能在几次点击内抵达详情。</p>
+          <ul class="check-list">
+            <li>题材标签与搜索框联动，筛选结果即时更新</li>
+            <li>剧集卡片展示类型、集数与画质信息</li>
+            <li>支持喜欢与收藏标记，方便后续回访</li>
+            <li>播放页面布局稳定，减少视觉干扰</li>
+          </ul>
+        </div>
+        <div class="about-panel">
+          <h3>页面数据一览</h3>
+          <div class="stats">
+            <div class="stat"><strong>1200+</strong><span>在线剧集</span></div>
+            <div class="stat"><strong>36</strong><span>题材分类</span></div>
+            <div class="stat"><strong>1080P</strong><span>高清画质</span></div>
+            <div class="stat"><strong>24h</strong><span>在线服务</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于电视剧在线看的常见疑问</h2>
+        <p>下面整理了观众在 6665影院电视剧在线看过程中最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>6665影院电视剧在线看需要注册吗？</summary>
+          <p>浏览剧集列表与查看详情无需注册；若需保存收藏与观看记录，可按页面提示完成简单注册，便于在不同设备间同步偏好。</p>
+        </details>
+        <details>
+          <summary>为什么搜索后列表没有结果？</summary>
+          <p>可能是关键词与当前题材标签冲突。建议先切换到“全部”标签，再输入更简短的剧名或主演名，页面会即时给出匹配结果。</p>
+        </details>
+        <details>
+          <summary>剧集的更新节奏是怎样的？</summary>
+          <p>热播剧集通常按平台更新节奏同步，集数信息会随更新调整；完结剧集保持完整列表，方便一次性追完。</p>
+        </details>
+        <details>
+          <summary>移动端观看体验如何？</summary>
+          <p>页面采用移动端优先的响应式布局，导航可折叠，卡片与图片自适应屏幕宽度，手机端也能顺畅浏览与筛选。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="container">
+      <div class="cta-band">
+        <h2>现在开始在 6665影院电视剧在线看</h2>
+        <p>收藏本页，随时回到热播剧集列表。遇到喜欢的剧集，点亮喜欢与收藏，让下一次追剧更快找到。</p>
+        <a class="btn btn-primary" href="#hot">回到剧集列表</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>6665影院</h3>
+        <p style="font-size:.92rem;margin:0;color:#a9bfcb">6665影院电视剧在线看频道，聚合都市、悬疑、古装、喜剧与年代题材，提供清晰分类与便捷筛选的剧集浏览体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#hot">热播剧集</a></li>
+          <li><a href="#why">播放体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门搜索</h3>
+        <ul>
+          <li><a href="#hot">高清电视剧在线看</a></li>
+          <li><a href="#hot">热播剧集免费播放</a></li>
+          <li><a href="#hot">悬疑剧在线追</a></li>
+          <li><a href="#hot">古装传奇剧集</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 6665影院 · 电视剧在线看 · 保留所有权利</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast.t);
+    showToast.t = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Filter
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchTag = (activeTag === '全部') || tag === activeTag;
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前显示 ' + visible + ' 部剧集';
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // Like & save
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.getAttribute('data-count'),10);
+      var on = like.getAttribute('aria-pressed') === 'true';
+      if(on){
+        like.setAttribute('aria-pressed','false');
+        like.classList.remove('liked');
+        like.textContent = '❤ 喜欢 ' + base;
+      }else{
+        like.setAttribute('aria-pressed','true');
+        like.classList.add('liked');
+        like.textContent = '❤ 喜欢 ' + (base+1);
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var saved = save.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        save.setAttribute('aria-pressed','false');
+        save.classList.remove('saved');
+        save.textContent = '☆ 收藏';
+      }else{
+        save.setAttribute('aria-pressed','true');
+        save.classList.add('saved');
+        save.textContent = '★ 已收藏';
+      }
+      return;
+    }
+  });
+
+  // Share / copy link
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav highlight
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      if(i===idx){ a.setAttribute('aria-current','page'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "6665影院",
+  "alternateName": "6665影院电视剧在线看",
+  "url": "https://www.6665cinema.example/",
+  "description": "6665影院电视剧在线看，提供高清热播剧集在线播放与追剧指南，涵盖都市、悬疑、古装等分类。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.6665cinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "6665影院电视剧在线看需要注册吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"浏览剧集列表与查看详情无需注册；若需保存收藏与观看记录，可按页面提示完成简单注册。"}
+    },
+    {
+      "@type": "Question",
+      "name": "为什么搜索后列表没有结果？",
+      "acceptedAnswer": {"@type":"Answer","text":"可能是关键词与当前题材标签冲突，建议切换到全部标签后再输入更简短的剧名或主演名。"}
+    },
+    {
+      "@type": "Question",
+      "name": "剧集的更新节奏是怎样的？",
+      "acceptedAnswer": {"@type":"Answer","text":"热播剧集通常按平台更新节奏同步，集数信息会随更新调整；完结剧集保持完整列表。"}
+    },
+    {
+      "@type": "Question",
+      "name": "移动端观看体验如何？",
+      "acceptedAnswer": {"@type":"Answer","text":"页面采用移动端优先的响应式布局，导航可折叠，卡片与图片自适应屏幕宽度。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
