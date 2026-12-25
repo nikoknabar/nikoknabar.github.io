@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花mv传媒_音乐MV拍摄制作_短视频视觉内容服务</title>
+<meta name="description" content="麻花mv传媒专注音乐MV拍摄制作与短视频视觉内容服务，提供创意策划、拍摄执行、剪辑调色与全网分发的一站式影像方案。">
+<meta name="keywords" content="麻花mv传媒,音乐MV拍摄制作,短视频视觉内容服务,MV导演团队">
+<meta name="author" content="麻花mv传媒">
+<meta property="og:title" content="麻花mv传媒_音乐MV拍摄制作_短视频视觉内容服务">
+<meta property="og:description" content="从一首demo到一支可被反复播放的影像，麻花mv传媒提供音乐MV与短视频的全案制作服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mahuamv.com/">
+<style>
+:root{
+  --brand:#E8552F;
+  --brand-dark:#C43F1D;
+  --brand-soft:#FFF0EA;
+  --ink:#1B2540;
+  --ink-soft:#4A5670;
+  --line:#E4E9F1;
+  --bg:#F5F7FB;
+  --white:#FFFFFF;
+  --accent:#2C9E96;
+  --radius:18px;
+  --shadow:0 14px 38px rgba(27,37,64,.10);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.78;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 14px}
+p{margin:0 0 14px}
+button{font-family:inherit}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+.section{padding:clamp(58px,7.5vw,104px) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:12px;
+}
+.section-head{max-width:760px;margin-bottom:clamp(30px,4vw,52px)}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.05rem);font-weight:800}
+.section-head p{color:var(--ink-soft);font-size:1rem;margin:0}
+:focus-visible{outline:3px solid rgba(232,85,47,.45);outline-offset:2px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  position:relative;
+  max-width:1180px;margin:0 auto;padding:13px 5vw;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.16rem;font-weight:800;letter-spacing:.01em}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#FC9A6B);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(232,85,47,.3);
+}
+.nav-list{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
+.nav-list a{position:relative;font-size:.94rem;color:var(--ink-soft);padding:6px 0;transition:color .22s}
+.nav-list a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:width .25s}
+.nav-list a:hover,.nav-list a:focus-visible{color:var(--brand)}
+.nav-list a:hover::after,.nav-list a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;align-items:center;gap:8px;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:8px 16px;font-size:.85rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle .bars{display:inline-flex;flex-direction:column;gap:4px}
+.nav-toggle .bars span{display:block;width:16px;height:2px;background:var(--brand);border-radius:2px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(118deg,#131C31 0%,#22375A 52%,#9C3D22 118%)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  opacity:.24;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 78% 20%,rgba(232,85,47,.45),transparent 58%);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(64px,10vw,116px) 0 clamp(48px,7vw,84px);max-width:1180px;margin:0 auto;padding-left:5vw;padding-right:5vw}
+.hero .eyebrow{color:#FFC1A6}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:800;letter-spacing:.01em;max-width:16em}
+.hero-lead{max-width:44em;font-size:clamp(.96rem,1.6vw,1.08rem);color:rgba(255,255,255,.86);margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:clamp(38px,6vw,60px)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .22s,background .22s,box-shadow .22s,color .22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 26px rgba(232,85,47,.34)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-top:1px solid rgba(255,255,255,.2);padding-top:26px}
+.stats li strong{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);font-weight:800;color:#fff;line-height:1.2}
+.stats li span{font-size:.82rem;color:rgba(255,255,255,.72)}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,4vw,56px);align-items:center}
+.about-copy h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:800}
+.about-copy p{color:var(--ink-soft)}
+.check-list{margin-top:22px;display:grid;gap:11px}
+.check-list li{position:relative;padding-left:28px;font-size:.95rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#FDB28C);
+}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- Services ---------- */
+.services{background:var(--bg)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:22px}
+.svc-card{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 26px 28px;transition:transform .28s,box-shadow .28s,border-color .28s;overflow:hidden;
+}
+.svc-card::before{
+  content:"";position:absolute;left:0;top:0;width:100%;height:3px;
+  background:linear-gradient(90deg,var(--brand),#FDB68F);transform:scaleX(0);transform-origin:left;transition:transform .35s;
+}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(232,85,47,.4)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-num{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand);display:block;margin-bottom:14px}
+.svc-card h3{font-size:1.1rem;font-weight:700;margin-bottom:10px}
+.svc-card p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* ---------- Works ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:28px}
+.filter-tags{display:flex;flex-wrap:wrap;gap:10px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;
+  font-size:.87rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff;min-width:220px}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:100%;color:var(--ink);font-family:inherit}
+.search-box input::placeholder{color:#9AA5B8}
+.search-box .ico{color:var(--brand);font-size:.95rem}
+.filter-result{font-size:.88rem;color:var(--ink-soft);min-height:1.4em;margin:-8px 0 18px}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.work-card{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:transform .3s,box-shadow .3s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-card.hidden{display:none}
+.work-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e9edf4}
+.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.work-card:hover .work-thumb img{transform:scale(1.07)}
+.work-tag{
+  position:absolute;left:14px;top:14px;background:rgba(27,37,64,.78);color:#fff;
+  font-size:.74rem;padding:4px 12px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work-title{font-size:1.04rem;font-weight:700;margin:0}
+.work-desc{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.work-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}
+.work-meta{font-size:.8rem;color:#8C97AB}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:6px 14px;font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn .heart{color:#B9C2D2;transition:.2s;font-size:.9rem}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn:hover .heart{color:var(--brand)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.like-btn.liked .heart{color:var(--brand)}
+
+/* ---------- Process ---------- */
+.process{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
+.step{
+  position:relative;background:#fff;border-radius:var(--radius);padding:30px 24px 26px;
+  border:1px solid var(--line);transition:transform .28s,box-shadow .28s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-size:1.5rem;font-weight:800;color:var(--brand);
+  margin-bottom:10px;letter-spacing:.04em;
+}
+.step h3{font-size:1.02rem;font-weight:700;margin-bottom:8px}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:880px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.faq-item.open{border-color:rgba(232,85,47,.45);box-shadow:0 8px 22px rgba(27,37,64,.07)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-size:1.32rem;line-height:1;transition:transform .28s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{margin:0;padding:0 22px 20px;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- Contact ---------- */
+.contact{background:linear-gradient(160deg,#1B2540 0%,#26375C 100%);color:#fff}
+.contact .eyebrow{color:#FFB39A}
+.contact .section-head h2{color:#fff}
+.contact .section-head p{color:rgba(255,255,255,.72)}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(26px,4vw,52px)}
+.contact-info{display:grid;gap:16px;align-content:start}
+.info-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px 20px}
+.info-item h3{font-size:.86rem;letter-spacing:.06em;color:#FFB39A;margin:0 0 6px;font-weight:700}
+.info-item p{margin:0;font-size:.94rem;color:rgba(255,255,255,.88)}
+.copy-btn{
+  margin-top:10px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;
+  border-radius:999px;padding:7px 16px;font-size:.82rem;cursor:pointer;transition:.22s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.16)}
+.contact-form{background:#fff;border-radius:var(--radius);padding:clamp(22px,3vw,32px);color:var(--ink)}
+.contact-form h3{font-size:1.05rem;margin-bottom:16px}
+.form-grid{display:grid;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.82rem;color:var(--ink-soft);font-weight:600}
+.field input,.field textarea{
+  border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.94rem;
+  font-family:inherit;color:var(--ink);background:#fff;transition:.2s;width:100%;
+}
+.field textarea{resize:vertical;min-height:96px}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(232,85,47,.15)}
+.contact-form .btn-primary{width:100%;margin-top:6px}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#141C2E;color:rgba(255,255,255,.7);padding-top:clamp(44px,6vw,64px)}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:0 5vw clamp(28px,4vw,40px);
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,48px);
+}
+.site-footer .logo{color:#fff;margin-bottom:12px}
+.footer-brand p{font-size:.9rem;max-width:30em;color:rgba(255,255,255,.62)}
+.site-footer h3{font-size:.9rem;color:#fff;margin-bottom:12px;letter-spacing:.05em}
+.footer-links ul{display:grid;gap:8px}
+.footer-links a{font-size:.9rem;color:rgba(255,255,255,.66);transition:color .2s}
+.footer-links a:hover{color:var(--brand)}
+.footer-contact p{font-size:.9rem;margin:0 0 8px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:18px 5vw;text-align:center;font-size:.82rem;color:rgba(255,255,255,.5)}
+
+/* ---------- Toast & to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,22px);
+  background:rgba(27,37,64,.95);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  box-shadow:0 12px 30px rgba(27,37,64,.3);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  opacity:0;transform:translateY(14px);transition:opacity .3s,transform .3s,background .2s;z-index:70;
+  box-shadow:0 10px 22px rgba(232,85,47,.36);
+}
+#toTop.show{opacity:1;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-media{order:-1}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .34s ease;
+    box-shadow:0 18px 32px rgba(27,37,64,.10);
+  }
+  .nav-list.open{max-height:440px}
+  .nav-list a{display:block;padding:14px 5vw;font-size:.96rem;border-top:1px solid var(--line)}
+  .nav-list a::after{display:none}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:20px}
+  .hero-actions{gap:10px}
+  .btn{padding:12px 22px;font-size:.9rem}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .work-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .faq-q{font-size:.93rem;padding:16px 18px}
+  .faq-a p{padding:0 18px 18px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"麻花mv传媒",
+  "alternateName":"麻花MV传媒",
+  "url":"https://www.mahuamv.com/",
+  "description":"麻花mv传媒是专注音乐MV拍摄制作与短视频视觉内容服务的影像团队，提供创意策划、拍摄执行、剪辑调色与全网分发的一站式方案。",
+  "foundingDate":"2018",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"杭州市",
+    "addressRegion":"浙江省",
+    "streetAddress":"西湖区创意路88号3号楼",
+    "addressCountry":"CN"
+  },
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "email":"hello@mahuamv.com",
+    "availableLanguage":["zh-CN"]
+  },
+  "sameAs":["https://weibo.com/mahuamv","https://www.douyin.com/user/mahuamv"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#home" aria-label="麻花mv传媒 首页">
+      <span class="mark" aria-hidden="true">麻</span>
+      <span>麻花mv传媒</span>
+    </a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        菜单
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow">音乐影像全案 · 杭州 · 全国接片</p>
+      <h1>麻花mv传媒：让每一段旋律都有画面</h1>
+      <p class="hero-lead">
+        麻花mv传媒是一家专注音乐影像与短视频内容的全案团队。从一首 demo 出发，我们完成故事设计、场景勘景、拍摄执行、剪辑调色到全网分发，让音乐人与品牌都能拥有一支被反复播放的三分钟。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看作品案例</a>
+        <a class="btn btn-ghost" href="#contact">预约拍摄档期</a>
+      </div>
+      <ul class="stats">
+        <li><strong>8 年</strong><span>音乐影像制作经验</span></li>
+        <li><strong>420+</strong><span>已交付MV与短片</span></li>
+        <li><strong>1.2 亿</strong><span>全网累计播放量</span></li>
+        <li><strong>36 人</strong><span>签约导演与摄制人员</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">关于麻花mv传媒</p>
+        <h2>一支把音乐翻译成画面的影像团队</h2>
+        <p>
+          麻花mv传媒成立于 2018 年，是一支从音乐现场成长起来的影像团队。八年里，我们拍过录音棚的深夜、天台的风、live house 的灯，也拍过山脊日出里为品牌而走的人群。我们相信一首歌的记忆点常常来自一个具体的画面，而麻花mv传媒的工作，就是找到那个画面，并把它做到足够扎实。
+        </p>
+        <p>
+          团队常驻杭州，可承接通宵棚拍、外景跟拍与多地联动拍摄。从提案到成片，麻花mv传媒坚持单一项目负责人制：客户只需要对接一个人，就能拿到带时分秒标注的分镜表、拍摄通告与最终交付清单，进度清晰可查。
+        </p>
+        <ul class="check-list">
+          <li>全案闭环：策划、拍摄、后期、交付由同一团队完成</li>
+          <li>可量化的沟通：分镜表、通告单、修改轮次写进合同</li>
+          <li>多平台适配：横屏 16:9、竖屏 9:16、方形 1:1 同步输出</li>
+          <li>数据回流：上线后提供播放量与完播率复盘建议</li>
+        </ul>
+      </div>
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="麻花mv传媒摄制组在录音棚内调试话筒，为音乐MV采集人声与同期声" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">服务项目</p>
+        <h2>从一首歌到一整套视觉资产</h2>
+        <p>麻花mv传媒按项目类型拆分服务模块，可单点合作，也可整包交付。每一项服务都配有明确的交付清单与时间节点。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <span class="svc-num">01</span>
+          <h3>音乐MV全案制作</h3>
+          <p>从歌曲 demo 出发，完成故事脚本、分镜设计、场景勘景与拍摄执行，为独立音乐人与唱片厂牌交付可直接上线的完整成片。</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">02</span>
+          <h3>短视频视觉内容</h3>
+          <p>为艺人账号与品牌账号搭建竖屏视觉体系，按月规划并交付系列短片，包含选题、拍摄、剪辑与封面标题设计。</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">03</span>
+          <h3>艺人视觉包装</h3>
+          <p>从人物定位到造型、打光与场景风格统一设计，让每一支物料都保留可辨识的个人气质，而不是一次性的素材拼贴。</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">04</span>
+          <h3>品牌广告片拍摄</h3>
+          <p>把产品卖点翻译成有情绪的镜头语言，提供 15 秒、30 秒、60 秒多版本剪辑，适配信息流、开屏与大屏媒介。</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">05</span>
+          <h3>后期剪辑与调色</h3>
+          <p>达芬奇调色与声音设计同步推进，动态字幕与转场节奏按平台观看习惯优化，让画面在手机小屏上依然有层次。</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">06</span>
+          <h3>分发与投放配合</h3>
+          <p>成片完成后提供多平台规格适配、封面与文案建议，配合上线节奏安排物料排期，让好内容被更快看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">作品案例</p>
+        <h2>近期上线的影像作品</h2>
+        <p>点击标签筛选作品类型，或用关键词搜索标题与简介，快速找到与你需求相近的案例。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="filter-tags" role="group" aria-label="作品类型筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="音乐MV">音乐MV</button>
+          <button class="filter-btn" data-filter="品牌短片">品牌短片</button>
+          <button class="filter-btn" data-filter="舞蹈影像">舞蹈影像</button>
+          <button class="filter-btn" data-filter="纪录片">纪录片</button>
+        </div>
+        <label class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索作品标题或关键词" aria-label="搜索作品">
+        </label>
+      </div>
+      <p class="filter-result" id="filterResult" role="status"></p>
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-tag="音乐MV">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80" alt="《夏日回声》音乐MV在废弃剧场拍摄，歌手手持麦克风面对夕阳演唱" loading="lazy">
+            <span class="work-tag">音乐MV</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">《夏日回声》</h3>
+            <p class="work-desc">在海边废弃剧场完成的三分钟叙事MV，一镜到底与跳切交替，用空间的空与满对照歌声的起落。</p>
+            <div class="work-foot">
+              <span class="work-meta">时长 3:12 · 杭州</span>
+              <button class="like-btn" data-count="238" aria-pressed="false" aria-label="为《夏日回声》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-num">238</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="音乐MV">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="《城市折叠》MV夜景拍摄现场，霓虹灯牌与雨滴玻璃形成反射光" loading="lazy">
+            <span class="work-tag">音乐MV</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">《城市折叠》</h3>
+            <p class="work-desc">取景于城市夜班公交沿线，用雨滴玻璃与霓虹反射塑造情绪，是麻花mv传媒首次尝试双机位接力拍摄的作品。</p>
+            <div class="work-foot">
+              <span class="work-meta">时长 3:48 · 上海</span>
+              <button class="like-btn" data-count="172" aria-pressed="false" aria-label="为《城市折叠》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-num">172</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="品牌短片">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80" alt="《轻野》品牌短片在户外山脊取景，摄影师用电影摄影机拍摄奔跑人群" loading="lazy">
+            <span class="work-tag">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">《轻野》</h3>
+            <p class="work-desc">户外装备品牌夏季形象片，山脊日出与晨跑人群实拍，同步输出 15 秒与 45 秒两版信息流剪辑。</p>
+            <div class="work-foot">
+              <span class="work-meta">时长 1:00 · 莫干山</span>
+              <button class="like-btn" data-count="146" aria-pressed="false" aria-label="为《轻野》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-num">146</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="舞蹈影像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=80" alt="《逆光练习》舞蹈影像在旧厂房拍摄，舞者逆光旋转，摄影组跟拍记录" loading="lazy">
+            <span class="work-tag">舞蹈影像</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">《逆光练习》</h3>
+            <p class="work-desc">旧厂房里的逆光长镜头，慢动作与现场鼓点同步，记录舞者在排练末段最疲惫也最真实的一次旋转。</p>
+            <div class="work-foot">
+              <span class="work-meta">时长 2:26 · 杭州</span>
+              <button class="like-btn" data-count="201" aria-pressed="false" aria-label="为《逆光练习》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-num">201</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="纪录片">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="《声音地图》纪录片拍摄现场，摄影师用相机记录老街区手艺人的工作台" loading="lazy">
+            <span class="work-tag">纪录片</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">《声音地图》</h3>
+            <p class="work-desc">记录城市里正在消失的手艺声音，从打铁铺到修表台，麻花mv传媒用同期声与环境音串联起一条听觉路线。</p>
+            <div class="work-foot">
+              <span class="work-meta">时长 8:15 · 浙江</span>
+              <button class="like-btn" data-count="118" aria-pressed="false" aria-label="为《声音地图》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-num">118</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="品牌短片">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="《三分钟告白》品牌短片棚拍现场，相机特写与柔光箱营造人物特写氛围" loading="lazy">
+            <span class="work-tag">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">《三分钟告白》</h3>
+            <p class="work-desc">为独立耳机品牌拍摄的用户故事短片，三位普通人的告白录音与棚内特写交错呈现，声音先行、画面跟随。</p>
+            <div class="work-foot">
+              <span class="work-meta">时长 3:00 · 杭州</span>
+              <button class="like-btn" data-count="164" aria-pressed="false" aria-label="为《三分钟告白》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-num">164</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">制作流程</p>
+        <h2>四个阶段，把想法变成可交付的成片</h2>
+        <p>麻花mv传媒把每一次合作拆成可确认的节点，避免“拍完再说”的模糊沟通。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>确认歌曲情绪、发布平台、预算区间与拍摄档期，给出初步方案与报价清单。</p>
+        </article>
+        <article class="step">
+          <h3>创意策划</h3>
+          <p>输出故事梗概、带时分秒的分镜表与场景勘景记录，确认造型与美术方向后锁定通告。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄执行</h3>
+          <p>导演、摄影、灯光与造型按通告单进场，现场配备监看与备份存储，重要镜头当天回看确认。</p>
+        </article>
+        <article class="step">
+          <h3>后期交付</h3>
+          <p>粗剪、调色、声音设计与字幕按约定轮次修改，最终交付母版与多平台规格版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">常见问答</p>
+        <h2>关于拍摄制作，你可能想知道</h2>
+        <p>以下为麻花mv传媒高频问题整理，点击展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支音乐MV的拍摄周期大概多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规三分钟的音乐MV，从创意确认到交付成片通常需要 3 至 5 周。其中前期策划与勘景约 1 周，拍摄 1 至 2 天，后期粗剪、调色与修改约 2 周。若遇外景天气或档期调整，我们会提前在通告单中预留弹性时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">只有一首 demo，没有完整脚本可以开始吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。麻花mv传媒的大部分项目都是从 demo 起步的。我们会先听歌、拆分段落情绪，再与艺人沟通想保留的关键画面，由团队补齐故事结构与分镜。你只需要说清楚不想拍什么，剩下的交给我们推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄费用主要由哪些部分构成？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般包括前期策划费、拍摄执行费（导演、摄影、灯光、造型与器材）、场地与演员费用、后期制作费与音乐版权确认费用。报价单会逐项列明，按项目规模浮动，不做模糊打包。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外地拍摄可以承接吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。团队以杭州为大本营，可承接全国范围的外景与多地联动拍摄。异地项目会额外核算交通、住宿与器材托运成本，并在勘景阶段提供远程选点建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片能提供哪些格式与规格？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>默认交付横屏 16:9 高清母版，可同步输出竖屏 9:16、方形 1:1 及不同码率的版本，并提供无字幕、无 logo 与带字幕三类文件，方便二次剪辑与平台投放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否包含上线后的分发与复盘？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>包含基础的分发建议。麻花mv传媒会提供封面方案、标题文案备选与上线时间建议；如果需要持续运营，可按月签订短视频内容合作，配合数据复盘优化下一批物料的拍摄方向。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">合作联系</p>
+        <h2>把你的歌，交给我们拍成画面</h2>
+        <p>填写需求表单，或直接复制商务邮箱联系我们。麻花mv传媒会在 1 个工作日内回复排期与初步报价。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-item">
+            <h3>商务合作</h3>
+            <p>hello@mahuamv.com</p>
+            <button class="copy-btn" id="copyBtn">复制邮箱地址</button>
+          </div>
+          <div class="info-item">
+            <h3>拍摄基地</h3>
+            <p>杭州市西湖区创意路 88 号 3 号楼（预约制，来访请提前一天联系）</p>
+          </div>
+          <div class="info-item">
+            <h3>接收范围</h3>
+            <p>音乐MV、艺人视觉物料、品牌短片、舞蹈影像与音乐纪录片，全国接片。</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>需求登记</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">称呼</label>
+              <input type="text" id="name" name="name" placeholder="你的姓名或艺名" required>
+            </div>
+            <div class="field">
+              <label for="way">联系方式</label>
+              <input type="text" id="way" name="way" placeholder="手机号或微信" required>
+            </div>
+            <div class="field">
+              <label for="need">需求说明</label>
+              <textarea id="need" name="need" placeholder="项目类型、期望上线时间、预算区间等"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">提交需求</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        <span class="mark" aria-hidden="true">麻</span>
+        <span>麻花mv传媒</span>
+      </div>
+      <p>专注音乐MV拍摄制作与短视频视觉内容服务，从创意策划到全网分发的一站式影像团队。</p>
+    </div>
+    <div class="footer-links">
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h3>联系方式</h3>
+      <p>商务邮箱：hello@mahuamv.com</p>
+      <p>拍摄基地：杭州市西湖区创意路 88 号</p>
+      <p>工作时间：周一至周六 10:00 – 20:00</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 麻花mv传媒 版权所有 · 浙ICP备2026000088号</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('workSearch');
+  var filterResult = document.getElementById('filterResult');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilters(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = card.textContent.toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery) > -1;
+      var show = tagOk && queryOk;
+      card.classList.toggle('hidden', !show);
+      if(show){ visible++; }
+    });
+    filterResult.textContent = visible === 0
+      ? '没有找到匹配的作品，试试其他关键词或切换标签。'
+      : '当前显示 ' + visible + ' 部作品';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      currentQuery = searchInput.value.trim().toLowerCase();
+      applyFilters();
+    });
+  }
+  applyFilters();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.querySelector('.like-num').textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制邮箱 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  var email = 'hello@mahuamv.com';
+  copyBtn.addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(function(){
+        toast('邮箱地址已复制：' + email);
+      }).catch(function(){
+        toast('复制失败，请手动选择邮箱地址 ' + email);
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = email;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('邮箱地址已复制：' + email); }
+      catch(e){ toast('请手动复制邮箱地址 ' + email); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 表单提交 ---------- */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var way = document.getElementById('way').value.trim();
+    if(!name || !way){
+      toast('请先填写称呼与联系方式');
+      return;
+    }
+    toast('需求已提交，麻花mv传媒将在 1 个工作日内与您联系');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
